@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f7f1" />
+    <meta name="description" content="دار جود لتحفيظ القرآن وعلومه — رفيق رحلتك مع كتاب الله حفظاً وتلاوةً وتدبّراً." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="دار جود | لتحفيظ القرآن وعلومه" />
+    <meta property="og:description" content="رحلتك مع القرآن تبدأ من هنا — حفظاً وتلاوةً وتدبّراً." />
+    <meta property="og:locale" content="ar" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/svg+xml" href="/dar-joud/favicon.svg" />
+    <script>
+      try {
+        const theme = localStorage.getItem('darjoud-theme');
+        const language = localStorage.getItem('darjoud-language');
+        if (theme === 'dark') document.documentElement.dataset.theme = 'dark';
+        if (language === 'en') {
+          document.documentElement.lang = 'en';
+          document.documentElement.dir = 'ltr';
+        }
+        document.documentElement.classList.add('js');
+      } catch {}
+    </script>
+    <title>دار جود | لتحفيظ القرآن وعلومه</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="./main.jsx"></script>
+  </body>
+</html>
