@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f7f2" />
+    <meta name="description" content="جمعية جود — برامج أسرية وصحية وإنسانية وبيئية تصنع أثرًا في حياة الأسرة والمجتمع." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="جمعية جود | أثر يبدأ من الأسرة" />
+    <meta property="og:description" content="اكتشف برامج جمعية جود في التوعية الأسرية والصحة والدعم الإنساني والبيئة." />
+    <meta property="og:locale" content="ar" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      try {
+        const theme = localStorage.getItem('joud-theme');
+        const language = localStorage.getItem('joud-language');
+        if (theme === 'dark') document.documentElement.dataset.theme = 'dark';
+        if (language === 'en') {
+          document.documentElement.lang = 'en';
+          document.documentElement.dir = 'ltr';
+        }
+        document.documentElement.classList.add('js');
+      } catch {}
+    </script>
+    <title>جمعية جود | أثر يبدأ من الأسرة</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
